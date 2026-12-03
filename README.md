@@ -5,6 +5,8 @@ instrumentation: a three-stage evaluation using the scanning vibrating electrode
 Archive DOI: **[10.5281/zenodo.20820224](https://doi.org/10.5281/zenodo.20820224)** (version-specific) · Release tag: **v2.0-review**
 (The tag names this research release only; the experiments themselves were not re-run.)
 
+**Associated article:** L. B. Coelho et al., "Retrieval augmentation improves reliability of large language models for specialist instrumentation: a three-stage evaluation using the scanning vibrating electrode technique", *Digital Discovery*, 2026. DOI: [10.1039/D6DD00414H](https://doi.org/10.1039/D6DD00414H).
+
 ## 1. What is (and is not) in this package
 
 | Folder | Content |
